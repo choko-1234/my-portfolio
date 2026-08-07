@@ -71,6 +71,50 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 
+.section h3 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+}
+
+.hobby-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hobby-list li {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.history-list {
+  list-style: none;
+  border-left: 2px solid var(--color-border);
+}
+
+.history-list li {
+  position: relative;
+  padding: 0 0 1rem 1.5rem;
+}
+
+.history-year {
+  display: inline-block;
+  font-weight: bold;
+  color: var(--color-accent);
+  margin-right: 0.75rem;
+}
+
 .skills__list {
   list-style: none;
   display: flex;
