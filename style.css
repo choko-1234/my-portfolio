@@ -84,14 +84,18 @@ a:hover {
   margin-bottom: 1.5rem;
 }
 
-.hobby-list {
+.hobby-list,
+.skills__list,
+.work-card__tags {
   list-style: none;
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
 }
 
-.hobby-list li {
+.hobby-list li,
+.skills__list li,
+.work-card__tags li {
   padding: 0.5rem 1rem;
   background: #f3f4f6;
   border-radius: 999px;
@@ -115,20 +119,6 @@ a:hover {
   margin-right: 0.75rem;
 }
 
-.skills__list {
-  list-style: none;
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.skills__list li {
-  padding: 0.5rem 1rem;
-  background: #f3f4f6;
-  border-radius: 999px;
-  font-size: 0.9rem;
-}
-
 .works__grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -146,19 +136,13 @@ a:hover {
 }
 
 .work-card__tags {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
   gap: 0.5rem;
   margin-bottom: 0.75rem;
 }
 
 .work-card__tags li {
   padding: 0.2rem 0.6rem;
-  background: #f3f4f6;
-  border-radius: 999px;
   font-size: 0.75rem;
-  color: var(--color-muted);
 }
 
 .work-card p {
