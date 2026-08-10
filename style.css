@@ -145,6 +145,22 @@ a:hover {
   margin-bottom: 0.5rem;
 }
 
+.work-card__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.work-card__tags li {
+  padding: 0.2rem 0.6rem;
+  background: #f3f4f6;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
 .work-card p {
   color: var(--color-muted);
   margin-bottom: 0.75rem;
